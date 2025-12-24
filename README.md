@@ -136,7 +136,7 @@ True Positives / False Negatives / False Positives / True Negatives
 
 **Ali Ahmed**
 💼 AI/ML Developer | 🎓 Deep Learning Enthusiast
-📧 [[YourEmail@example.com](mailto:YourEmail@example.com)]
+📧 [[YourEmail@example.com](mailto:q707246@gmail.com)]
 🌐 [Your LinkedIn or Portfolio link]
 
 ---
